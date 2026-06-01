@@ -7,6 +7,7 @@
     d:DesignHeight="300" d:DesignWidth="400">
 
     <Grid x:Name="LayoutRoot" Background="White">
+        <Button x:Name="button" Content="Button" HorizontalAlignment="Left" Height="57" Margin="125,129,0,0" VerticalAlignment="Top" Width="109"/>
 
     </Grid>
 </UserControl>
