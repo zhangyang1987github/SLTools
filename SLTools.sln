@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 14
+VisualStudioVersion = 14.0.25420.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SLTools", "SLTools\SLTools.csproj", "{9F35EEDB-2043-42E3-85E1-0F566C0E6507}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SLTools.Web", "SLTools.Web\SLTools.Web.csproj", "{CA2F316D-501D-48E0-AEEC-15A4F5087F18}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9F35EEDB-2043-42E3-85E1-0F566C0E6507}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F35EEDB-2043-42E3-85E1-0F566C0E6507}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F35EEDB-2043-42E3-85E1-0F566C0E6507}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F35EEDB-2043-42E3-85E1-0F566C0E6507}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CA2F316D-501D-48E0-AEEC-15A4F5087F18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA2F316D-501D-48E0-AEEC-15A4F5087F18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA2F316D-501D-48E0-AEEC-15A4F5087F18}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA2F316D-501D-48E0-AEEC-15A4F5087F18}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
